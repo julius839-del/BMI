@@ -1,0 +1,5 @@
+{
+  "name": "BMI Calculator",
+  "description": "A modern, responsive BMI calculator with real-time feedback and health category indicators.",
+  "requestFramePermissions": []
+}
